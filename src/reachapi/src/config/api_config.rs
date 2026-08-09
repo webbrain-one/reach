@@ -51,6 +51,10 @@ pub struct ApiConfig {
     /// Set Gemini API key
     search_engine_id: Option<String>,
 
+    /// Gemini generation config for structured output
+    #[arg(long)]
+    pub generation_config: Option<String>,
+
     /// Show current configuration
     #[arg(long)]
     pub show: bool,
